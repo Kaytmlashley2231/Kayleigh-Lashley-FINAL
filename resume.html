@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Kayleigh Lashley | Resume</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .resume-header {
+            text-align: center;
+            border-bottom: 3px dashed var(--black);
+            padding-bottom: 14px;
+            margin-bottom: 18px;
+        }
+        .resume-header h1 {
+            margin: 0 0 6px;
+        }
+        .resume-contact {
+            font-weight: bold;
+            font-size: 0.95rem;
+        }
+        .resume-section {
+            margin-bottom: 20px;
+        }
+        .resume-section h2 {
+            display: inline-block;
+            background: var(--deep-ocean);
+            color: var(--white);
+            border: 3px solid var(--black);
+            box-shadow: 4px 4px 0px var(--black);
+            padding: 4px 12px;
+            margin: 0 0 12px;
+            font-size: 1.05rem;
+            text-transform: uppercase;
+        }
+        .resume-job {
+            margin-bottom: 14px;
+        }
+        .resume-job-title {
+            font-weight: bold;
+            font-size: 1.05rem;
+            color: var(--deep-ocean);
+        }
+        .resume-job-meta {
+            font-size: 0.9rem;
+            font-weight: bold;
+            margin-bottom: 6px;
+        }
+        .resume-list {
+            margin: 6px 0 0 18px;
+            padding: 0;
+        }
+        .resume-list li {
+            margin-bottom: 4px;
+        }
+        .resume-actions {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 20px;
+        }
+        @media print {
+            body { background: #fff; padding: 0; }
+            body::after, .desktop-shortcuts, .window-header, nav, .marquee-container, .footer, .os-taskbar, .resume-actions { display: none !important; }
+            .window { border: none; box-shadow: none; max-width: 100%; width: 100%; }
+            .pixel-card { box-shadow: none; background: #fff; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="desktop-shortcuts">
+    <div class="shortcut-group">
+        <a href="index.html" class="desktop-chip" id="btn-restore">
+            <span class="status-dot"></span> HOME
+        </a>
+        <a href="work.html" class="desktop-chip">&#127912; WORK</a>
+        <a href="about.html" class="desktop-chip">&#128100; ABOUT</a>
+        <a href="resume.html" class="desktop-chip">&#128196; RESUME</a>
+        <a href="contact.html" class="desktop-chip">&#9993; CONTACT</a>
+    </div>
+    <div class="shortcut-group">
+        <button type="button" class="desktop-chip" id="theme-toggle">THEME: TROPICAL OASIS</button>
+        <button type="button" class="desktop-chip" id="sound-toggle">SFX: ON</button>
+    </div>
+</div>
+
+<div class="window" id="main-window">
+    <div class="window-header">
+        <span class="window-title">&#9733; KAYLEIGH_RESUME.EXE</span>
+        <div class="window-controls">
+            <a href="index.html" class="control-btn" title="Home Page">H</a>
+            <a href="work.html" class="control-btn" title="My Work Page">W</a>
+            <button type="button" class="control-btn" id="btn-minimize" title="Minimize / Expand Window">_</button>
+            <button type="button" class="control-btn" id="btn-maximize" title="Toggle Wide Mode">&#9633;</button>
+            <a href="contact.html" class="control-btn close" title="Contact Page">!</a>
+        </div>
+    </div>
+
+    <div class="window-body">
+        <nav aria-label="Primary Navigation">
+            <a href="index.html">Home</a>
+            <a href="work.html">My Work</a>
+            <a href="about.html">About Me</a>
+            <a href="resume.html" class="active">Resume</a>
+            <a href="contact.html">Contact Me</a>
+        </nav>
+
+        <div class="marquee-container">
+            <div class="marquee-text">WELCOME TO KAYLEIGH LASHLEY'S PORTFOLIO /// VIEW OR PRINT MY RESUME /// UPDATED 2026</div>
+        </div>
+
+        <main class="content">
+            <section id="resume" class="is-visible">
+                <div class="pixel-card white-bg">
+                    <div class="resume-header">
+                        <h1>KAYLEIGH LASHLEY</h1>
+                        <div class="resume-contact">
+                            New York City, NY &nbsp;|&nbsp; 347-901-8042 &nbsp;|&nbsp;
+                            <a href="mailto:kaytmlashley@gmail.com" class="contact-link">kaytmlashley@gmail.com</a>
+                        </div>
+                    </div>
+
+                    <div class="resume-section">
+                        <h2>Professional Summary</h2>
+                        <p>Responsible, caring and dependable individual with hands on experience providing childcare and pet care. Skilled at supervising children, creating safe and engaging activities, and ensuring pets receive proper care and attention. Strong communication, patience and problem solving abilities with a commitment to maintaining a safe and positive environment.</p>
+                    </div>
+
+                    <div class="resume-section">
+                        <h2>Skills</h2>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Child supervision and safety</span>
+                            <span class="skill-tag">Pet care and feeding</span>
+                            <span class="skill-tag">Patience and empathy</span>
+                            <span class="skill-tag">Time management and organization</span>
+                            <span class="skill-tag">Problem solving and decision making</span>
+                            <span class="skill-tag">Communication and interpersonal skills</span>
+                            <span class="skill-tag">Basic meal preparation</span>
+                            <span class="skill-tag">Cleaning and household organization</span>
+                            <span class="skill-tag">Reliability and responsibility</span>
+                            <span class="skill-tag">Activity planning and entertainment</span>
+                        </div>
+                    </div>
+
+                    <div class="resume-section">
+                        <h2>Experience</h2>
+                        <div class="resume-job">
+                            <div class="resume-job-title">Babysitter</div>
+                            <div class="resume-job-meta">New York City, NY &nbsp;|&nbsp; September 2019 &ndash; Present</div>
+                            <ul class="resume-list">
+                                <li>Provided regular care for children of various ages, ensuring their safety and well being.</li>
+                                <li>Planned fun and educational activities, including games, crafts and outdoor play.</li>
+                                <li>Prepared snacks, simple meals and assisted with daily routines.</li>
+                                <li>Helped with homework and encouraged positive behavior.</li>
+                                <li>Managed bedtime routines and maintained a clean, organized environment.</li>
+                            </ul>
+                        </div>
+
+                        <div class="resume-job">
+                            <div class="resume-job-title">Pet Caregiver</div>
+                            <div class="resume-job-meta">New York City, NY &nbsp;|&nbsp; January 2020 &ndash; Present</div>
+                            <ul class="resume-list">
+                                <li>Fed, watered and cared for pets on a daily basis.</li>
+                                <li>Walked dogs and provided exercise and playtime.</li>
+                                <li>Cleaned pet areas and ensured pets were comfortable and safe.</li>
+                                <li>Monitored pets for signs of illness or distress and communicated concerns to the owner.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="resume-section">
+                        <h2>Achievements</h2>
+                        <ul class="resume-list">
+                            <li>Earned the trust of owners through dependable and responsible caregiving.</li>
+                            <li>Successfully managed the care of multiple children and pets at the same time.</li>
+                            <li>Demonstrated patience and adaptability in handling different needs and situations.</li>
+                        </ul>
+                    </div>
+
+                    <div class="resume-section">
+                        <h2>Education</h2>
+                        <div class="resume-job">
+                            <div class="resume-job-title">Frank Sinatra School of the Arts High School</div>
+                            <div class="resume-job-meta">New York City, NY &nbsp;|&nbsp; September 2020 &ndash; June 2024</div>
+                        </div>
+                        <div class="resume-job">
+                            <div class="resume-job-title">New York City College of Technology</div>
+                            <div class="resume-job-meta">August 2024 &ndash; Present</div>
+                        </div>
+                    </div>
+
+                    <div class="resume-actions">
+                        <button type="button" class="pixel-btn" onclick="window.print()">&#128424; Print / Save Resume</button>
+                        <a href="index.html" class="pixel-btn">&#9668; Back to Home</a>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <span>&copy; 2026 KAYLEIGH LASHLEY - Y2K GAMING EDITION</span>
+            <span class="hit-counter" id="hit-counter">VISITORS: 001338</span>
+        </footer>
+    </div>
+</div>
+
+<div class="os-taskbar">
+    <a href="index.html" class="start-btn">&#9733; START</a>
+    <span>READY // KAYLEIGH_OS v2.6</span>
+    <span class="taskbar-clock" id="taskbar-clock">12:00:00 PM</span>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
